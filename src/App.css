@@ -2,37 +2,132 @@
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
 .App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40px 20px;
   color: white;
+  min-height: 100vh;
 }
 
-.App-link {
-  color: #61dafb;
+.App-header h1 {
+  margin-bottom: 10px;
+  font-size: 2.5rem;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.api-status {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px 16px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+  font-size: 0.9rem;
+}
+
+.user-form {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 40px;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  backdrop-filter: blur(10px);
+}
+
+.user-form h2 {
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.user-form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.user-form button {
+  background: #4CAF50;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.user-form button:hover:not(:disabled) {
+  background: #45a049;
+}
+
+.user-form button:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+}
+
+.users-list {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.users-list h2 {
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.user-card {
+  background: rgba(255, 255, 255, 0.15);
+  margin: 15px 0;
+  padding: 20px;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.user-card h3 {
+  margin: 0 0 10px 0;
+  color: #fff;
+}
+
+.user-card p {
+  margin: 5px 0;
+  color: #f0f0f0;
+}
+
+.user-card small {
+  color: #ddd;
+  font-size: 0.8rem;
+}
+
+.delete-btn {
+  background: #f44336;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.delete-btn:hover {
+  background: #da190b;
+}
+
+@media (max-width: 768px) {
+  .App-header {
+    padding: 20px 10px;
   }
-  to {
-    transform: rotate(360deg);
+  
+  .user-form {
+    margin: 0 10px 40px 10px;
+  }
+  
+  .users-list {
+    margin: 0 10px;
   }
 }
